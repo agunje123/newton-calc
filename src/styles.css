@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
   --color-primary-50: #e6f2ff;
@@ -50,4 +50,16 @@
   --color-neutral-950: #0d0d0f;
 
   --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+.btn {
+  @apply flex justify-center items-center gap-2 bg-primary-500 hover:bg-primary-600 text-white font-semibold px-7 py-4 rounded-xl transition-colors cursor-pointer;
+}
+
+.header-text {
+  @apply text-6xl lg:text-8xl md:text-7xl font-black leading-tight text-neutral-950
+}
+
+.header-accent {
+  @apply text-primary-500 italic uppercase
 }

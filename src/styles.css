@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #e6f2ff;
+  --color-primary-100: #cce5ff;
+  --color-primary-200: #99ccff;
+  --color-primary-300: #66b3ff;
+  --color-primary-400: #3399ff;
+  --color-primary-500: #007aff;
+  --color-primary-600: #0066d6;
+  --color-primary-700: #0052ad;
+  --color-primary-800: #003d85;
+  --color-primary-900: #00295c;
+  --color-primary-950: #001433;
+
+  --color-secondary-50: #fff0eb;
+  --color-secondary-100: #ffe2d6;
+  --color-secondary-200: #ffbfad;
+  --color-secondary-300: #ff9d85;
+  --color-secondary-400: #ff7a5c;
+  --color-secondary-500: #ff5733;
+  --color-secondary-600: #d6390d;
+  --color-secondary-700: #ad2a00;
+  --color-secondary-800: #851f00;
+  --color-secondary-900: #5c1500;
+  --color-secondary-950: #330a00;
+
+  --color-tertiary-50: #fff8eb;
+  --color-tertiary-100: #fff1d6;
+  --color-tertiary-200: #ffe4ad;
+  --color-tertiary-300: #ffd785;
+  --color-tertiary-400: #ffca5c;
+  --color-tertiary-500: #ffbd2e;
+  --color-tertiary-600: #d69900;
+  --color-tertiary-700: #ad7a00;
+  --color-tertiary-800: #855c00;
+  --color-tertiary-900: #4d3600;
+  --color-tertiary-950: #1a1200;
+
+  --color-neutral-50: #f2f2f4;
+  --color-neutral-100: #e4e4e7;
+  --color-neutral-200: #c9cacf;
+  --color-neutral-300: #adadb5;
+  --color-neutral-400: #90929b;
+  --color-neutral-500: #747781;
+  --color-neutral-600: #5d5e69;
+  --color-neutral-700: #474851;
+  --color-neutral-800: #2d2e33;
+  --color-neutral-900: #1a1b1e;
+  --color-neutral-950: #0d0d0f;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+}

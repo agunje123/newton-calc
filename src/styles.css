@@ -56,6 +56,14 @@
   @apply flex justify-center items-center gap-2 bg-primary-500 hover:bg-primary-600 text-white font-semibold px-7 py-4 rounded-xl transition-colors cursor-pointer;
 }
 
+.btn-header {
+  @apply flex justify-center items-center gap-2 bg-primary-500 hover:bg-primary-600 text-white font-semibold px-4 py-2 rounded-xl transition-colors cursor-pointer;
+}
+
+.btn-header:disabled {
+  @apply opacity-30 cursor-not-allowed pointer-events-none;
+}
+
 .header-text {
   @apply text-6xl lg:text-8xl md:text-7xl font-black leading-tight text-neutral-950
 }

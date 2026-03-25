@@ -14,6 +14,9 @@ import { Diagnosis } from './components/diagnosis';
         <span class="material-symbols-rounded text-2xl text-primary-500">healing</span>
         <span class="text-xl font-bold text-neutral-950">Njutn Kalkulator</span>
       </div>
+      <button class="btn-header" (click)="step.set(step() - 1)" [disabled]="step() === 0">
+        <span class="material-symbols-rounded">arrow_back</span> Natrag
+      </button>
     </header>
     <main
       class="flex-1 flex flex-col justify-center items-center bg-neutral-50 px-[5vw] py-[4vh] overflow-y-auto"

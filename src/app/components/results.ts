@@ -36,7 +36,7 @@ function computeChart(data: number[]) {
   imports: [],
   template: `
     <section class="flex flex-col gap-6">
-      <h1 class="header-text">Vaša <span class="header-accent">njutnaža</span></h1>
+      <h1 class="header-text">Vaša <span class="header-accent">njutnaža</span>.</h1>
 
       <div class="bg-white rounded-2xl p-5 flex flex-col gap-3">
         <span class="text-sm font-bold text-neutral-700">Njutni kroz tjedan</span>

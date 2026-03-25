@@ -6,8 +6,8 @@ import { Component, EventEmitter, Output } from '@angular/core';
   template: `
     <section class="flex flex-col gap-[4vh]">
       <h1 class="header-text">
-        Muče vas njutni?<br />
-        Saznaj koliko ih imaš <span class="header-accent">točno.</span>
+        Muče te njutni?<br />
+        Saznaj kakva ti je šansa za <span class="header-accent">oporavak</span>.
       </h1>
       <div
         class="border border-amber-300 flex items-center gap-2 self-start bg-amber-200 text-amber-900 text-xs font-semibold uppercase tracking-widest px-4 py-2 rounded-full"
@@ -16,7 +16,7 @@ import { Component, EventEmitter, Output } from '@angular/core';
         Odobreno od strane Franka!
       </div>
       <div class="flex items-center justify-center gap-6">
-        <button class="btn" (click)="proceed.emit()">Izmjeri njutnažu</button>
+        <button class="btn" (click)="proceed.emit()">Izračunaj Njutnažu</button>
         <div class="flex flex-col">
           <span class="text-xs font-semibold uppercase tracking-widest text-neutral-400"
             >Prosječno čekanje:</span

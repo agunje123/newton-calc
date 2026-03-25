@@ -9,11 +9,11 @@ const PARTS = [
 
 const SEVERITY_LABELS = [
   '',
-  'Spreman za hidru',
-  'Samo za alibi',
-  'Ne igran obranu',
-  'Ne mogu bačvu pogodit',
-  'Piši minus',
+  'Spreman za hidru.',
+  'Samo mi treba za alibi.',
+  'Ne igram obranu.',
+  'Ne mogu bačvu pogoditi!',
+  'Piši minus.',
 ];
 
 const SEVERITY_EMOJIS = ['', '⚡', '🩹', '🧊', '🧱', '💀'];
